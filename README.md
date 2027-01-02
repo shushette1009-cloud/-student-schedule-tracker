@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Schedule Tracker
 
 A mobile-friendly web application for college students to organize class schedules, subjects, and assignment deadlines.
@@ -170,3 +171,6 @@ Run `npm run server`, then use the requests in `api.http`. Expected health respo
 ```
 
 Record your actual test date and response in your submission after testing.
+=======
+# -student-schedule-tracker
+>>>>>>> 1f6b3685e9064b56361efd8731e226958842875f
